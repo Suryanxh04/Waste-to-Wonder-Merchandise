@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+}
+
+/* small design helpers */
+.bg-eco-gradient {
+  background: linear-gradient(180deg, rgba(58,168,75,0.06) 0%, rgba(102,190,118,0.03) 100%);
+}
+
+.card-shadow {
+  box-shadow: 0 6px 20px rgba(16,24,40,0.05);
+}
